@@ -1,0 +1,11 @@
+{
+  "source": "mock-ai",
+  "module": "REST API",
+  "testCases": [
+    "Verify GET API",
+    "Verify POST API",
+    "Verify PUT API",
+    "Verify DELETE API",
+    "Verify schema validation"
+  ]
+}

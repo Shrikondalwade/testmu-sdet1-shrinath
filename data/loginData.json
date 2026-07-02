@@ -1,0 +1,40 @@
+{
+    "validUser": {
+        "username": "Admin",
+        "password": "admin123"
+    },
+
+    "invalidUser": {
+        "username": "Admin",
+        "password": "WrongPassword"
+    },
+
+    "emptyUser": {
+        "username": "",
+        "password": ""
+    },
+
+    "invalidUsername": {
+        "username": "InvalidUser",
+        "password": "admin123"
+    },
+
+    "forgotPassword": {
+        "username": "Admin"
+    },
+
+    "expectedMessages": {
+        "invalidCredentials": "Invalid credentials",
+        "dashboardTitle": "Dashboard"
+    },
+
+    "sessionExpiry": {
+        "clearCookies": true
+    },
+
+    "bruteForce": {
+        "attempts": 5,
+        "username": "Admin",
+        "password": "WrongPassword"
+    }
+}

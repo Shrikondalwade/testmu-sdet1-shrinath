@@ -1,0 +1,48 @@
+{
+    "dashboard": {
+        "title": "Dashboard"
+    },
+
+    "widgets": [
+        {
+            "name": "Time at Work",
+            "visible": true
+        },
+        {
+            "name": "My Actions",
+            "visible": true
+        },
+        {
+            "name": "Quick Launch",
+            "visible": true
+        },
+        {
+            "name": "Buzz",
+            "visible": true
+        }
+    ],
+
+    "responsive": {
+        "desktop": {
+            "width": 1440,
+            "height": 900
+        },
+        "tablet": {
+            "width": 768,
+            "height": 1024
+        },
+        "mobile": {
+            "width": 375,
+            "height": 812
+        }
+    },
+
+    "filters": {
+        "searchText": "Admin"
+    },
+
+    "permissions": {
+        "adminCanView": true,
+        "employeeCanView": false
+    }
+}

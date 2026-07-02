@@ -1,0 +1,71 @@
+Generate comprehensive Gherkin test cases for the Login module of a web application.
+
+Application Features:
+
+- Username Login
+- Password Login
+- Forgot Password
+- Logout
+- Session Management
+
+Generate positive, negative, boundary, usability, and security test cases.
+
+Cover the following scenarios:
+
+1. Valid Login
+
+2. Invalid Username
+
+3. Invalid Password
+
+4. Invalid Username and Password
+
+5. Empty Username
+
+6. Empty Password
+
+7. Empty Username and Password
+
+8. Forgot Password
+
+9. Logout
+
+10. Session Expiry
+
+11. Multiple Browser Tabs
+
+12. Browser Refresh
+
+13. Remember Me
+
+14. Password Masking
+
+15. SQL Injection
+
+16. XSS Input
+
+17. Brute Force Lockout
+
+18. Password Case Sensitivity
+
+19. Username Case Sensitivity
+
+20. Slow Network
+
+Generate output using Gherkin syntax.
+
+Use:
+
+Feature
+
+Background
+
+Scenario
+
+Given
+
+When
+
+Then
+
+Generate reusable scenarios suitable for Playwright automation.

@@ -1,0 +1,39 @@
+{
+  "name": "testmu-sdet1-shrinath",
+  "version": "1.0.0",
+  "description": "AI Native SDET Assessment using Playwright and OpenAI",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "headed": "playwright test --headed",
+    "debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "test:login": "playwright test tests/login.spec.js",
+    "test:dashboard": "playwright test tests/dashboard.spec.js",
+    "test:api": "playwright test tests/api.spec.js",
+    "clean": "rimraf test-results playwright-report reports/html",
+    "posttest": "node hooks/globalTeardown.js",
+    "generate:testcases": "node ai/testCaseGenerator.js"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "openai",
+    "testmu",
+    "sdet",
+    "ai"
+  ],
+  "author": "Shrinath Kondalwade",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.2",
+    "dotenv": "^16.6.1",
+    "fs-extra": "^11.3.6",
+    "openai": "^4.104.0",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "rimraf": "^6.0.1"
+  }
+}

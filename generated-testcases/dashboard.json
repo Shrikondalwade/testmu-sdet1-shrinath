@@ -1,0 +1,11 @@
+{
+  "source": "mock-ai",
+  "module": "Dashboard",
+  "testCases": [
+    "Verify dashboard load",
+    "Verify widgets visibility",
+    "Verify navigation menu",
+    "Verify logout",
+    "Verify UI responsiveness"
+  ]
+}

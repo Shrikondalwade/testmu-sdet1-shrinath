@@ -1,0 +1,101 @@
+Generate comprehensive Playwright API test scenarios in Gherkin format for a REST API.
+
+Application supports:
+
+- Authentication
+- Authorization
+- CRUD Operations
+
+Generate positive, negative, security, and performance scenarios.
+
+Cover:
+
+Authentication
+
+1. Valid Token
+
+2. Invalid Token
+
+3. Missing Token
+
+CRUD
+
+4. GET
+
+5. GET by ID
+
+6. POST
+
+7. PUT
+
+8. PATCH
+
+9. DELETE
+
+Validation
+
+10. Schema Validation
+
+11. Response Header Validation
+
+12. Response Time Validation
+
+Negative
+
+13. Invalid Payload
+
+14. Missing Required Fields
+
+15. Invalid Endpoint
+
+16. Unsupported HTTP Method
+
+17. Invalid Content-Type
+
+HTTP Errors
+
+18. 400 Bad Request
+
+19. 401 Unauthorized
+
+20. 403 Forbidden
+
+21. 404 Not Found
+
+22. 409 Conflict
+
+23. 422 Validation Error
+
+24. 429 Rate Limiting
+
+25. 500 Internal Server Error
+
+Security
+
+26. SQL Injection Payload
+
+27. XSS Payload
+
+28. Large Payload
+
+29. Special Characters
+
+30. Unicode Characters
+
+Generate output in Gherkin syntax.
+
+Use:
+
+Feature
+
+Background
+
+Scenario
+
+Given
+
+When
+
+Then
+
+The scenarios should be reusable for Playwright API automation.

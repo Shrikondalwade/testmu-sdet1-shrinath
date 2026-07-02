@@ -1,0 +1,11 @@
+{
+  "source": "mock-ai",
+  "module": "Login",
+  "testCases": [
+    "Verify valid login",
+    "Verify invalid login",
+    "Verify empty username validation",
+    "Verify empty password validation",
+    "Verify session timeout"
+  ]
+}
